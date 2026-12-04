@@ -5,11 +5,9 @@
   </a>
 </div><br>
 
-Sou um Desenvolvedor Back-End, entusiasmado e apaixonado por tecnologia. Comecei os estudos na área da programação em 2020 em uma formação inicial em ADS pela UNOPAR. No início de 2023 dei o arranque para embarcar de vez na área estudando por conta própria e depois passando em um processo seletivo pela Recode onde mais de 15 mil pessoas se inscreveram.
-
-Determinação e foco me ajudaram a estar onde estou. Prezo por habilidades de comunicação, trabalho em equipe e gestão do tempo tanto quanto habilidades técnicas. Busco sempre conhecimento e sou bastante curioso para aprender mais do que já sei.
-
-Experiências anteriores me ajudaram a ser uma pessoa de confiança e proativa no trabalho, visando ser produtivo e aprimorar minhas habilidades técnicas. Tenho características autodidatas, mas sem dispensar ajuda de pessoas mais sábias.</div>
+Desenvolvedor de Software Júnior com foco em Back-end, atuando no desenvolvimento e sustentação de aplicações corporativas de alta disponibilidade. Experiência em criação e manutenção de APIs REST, arquitetura de microsserviços, integração entre sistemas, automação de processos e troubleshooting em ambientes produtivos.
+Atuação direta na sustentação do Portal do Fornecedor da Localiza, realizando correção de bugs críticos em produção, análise e tratamento de incidentes, remediação de vulnerabilidades de segurança, otimização de aplicações legadas e evolução contínua de soluções estratégicas para o negócio.
+Experiência com desenvolvimento orientado por IA, utilizando prompts e skills especializadas para refinamento técnico, validação de requisitos e aceleração da entrega de funcionalidades, sempre com revisão técnica e validação humana dos artefatos gerados.</div>
 <hr>
 <div align="center" ><br>
 🌐 Socials:<br>
