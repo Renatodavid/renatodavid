@@ -4,10 +4,21 @@
     <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=30&color=0000CD&center=true&vCenter=true&width=500&lines=About+me!👻;Welcome+to+my+Github+profile+👨‍💻;My+name's+Renato+David+🧙‍♂️;I'm+a+fullstack+student+Quality+Assurance🧛‍♀">
   </a>
 </div><br>
+Desenvolvimento, sustentação e evolução de aplicações corporativas utilizando C#, .NET e arquitetura baseada em microsserviços.
 
-Desenvolvedor de Software Júnior com foco em Back-end, atuando no desenvolvimento e sustentação de aplicações corporativas de alta disponibilidade. Experiência em criação e manutenção de APIs REST, arquitetura de microsserviços, integração entre sistemas, automação de processos e troubleshooting em ambientes produtivos.
-Atuação direta na sustentação do Portal do Fornecedor da Localiza, realizando correção de bugs críticos em produção, análise e tratamento de incidentes, remediação de vulnerabilidades de segurança, otimização de aplicações legadas e evolução contínua de soluções estratégicas para o negócio.
-Experiência com desenvolvimento orientado por IA, utilizando prompts e skills especializadas para refinamento técnico, validação de requisitos e aceleração da entrega de funcionalidades, sempre com revisão técnica e validação humana dos artefatos gerados.</div>
+Atuação no desenvolvimento e manutenção de APIs REST, integrações entre sistemas, mensageria com RabbitMQ e soluções escaláveis para o Portal do Fornecedor da Localiza.
+
+Responsável pela sustentação de aplicações críticas, realizando investigação e resolução de incidentes em produção, correção de bugs críticos, análise de logs e troubleshooting para garantir a disponibilidade e confiabilidade dos serviços.
+
+Monitoramento contínuo da saúde das aplicações através do Datadog, utilizando logs, métricas, traces, dashboards e alertas para identificação proativa de falhas, gargalos de desempenho e causas raiz de incidentes.
+
+Participação na modernização de sistemas legados desenvolvidos em .NET Framework, bem como na migração de aplicações entre as versões .NET 6, .NET 8, .NET 9 e .NET 10, contribuindo para redução de débito técnico e atualização tecnológica das plataformas.
+
+Atuação na implementação e manutenção de pipelines CI/CD, deploy contínuo, automações internas e integração entre serviços distribuídos.
+
+Experiência com tratamento e remediação de vulnerabilidades de segurança, análise de impacto das correções e fortalecimento da conformidade das aplicações.
+
+Participação ativa em refinamentos técnicos utilizando Inteligência Artificial para análise e validação de requisitos. Desenvolvimento assistido por IA utilizando skills especializadas para geração de código, revisão de implementações e aceleração da entrega de funcionalidades, sempre aplicando validação técnica e revisão humana.</div>
 <hr>
 <div align="center" ><br>
 🌐 Socials:<br>
